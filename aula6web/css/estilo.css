@@ -1,0 +1,24 @@
+div#total{
+    width: 960px;
+    height:auto;
+    margin:auto; /*centraliza divisao na página*/
+}
+header#topo{
+    width: 960px;
+    height: 80px;
+    background-color: #FFF;
+    float: left;
+    background-color: pink;
+}
+figure#logotipo{
+    width: 200px;
+    height: 60px;
+    background-color: #FFF;
+    margin: 10px auto;
+}
+div#banner{
+    width: 960px;
+    height: 300px;
+    float: left;
+    background-image: url('../img/Banner.webp');
+}
